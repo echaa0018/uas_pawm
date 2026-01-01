@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+coverage/
+.nyc_output/
+
+# Production/Build (Web/Vite)
+dist/
+build/
+*.local
+
+# React Native - General
+.expo/
+.metro/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+watchmanconfig
+*.log
+
+# React Native - Android
+android/app/debug.keystore
+android/app/build/
+android/app/.cxx/
+android/.gradle/
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+
+# React Native - iOS
+ios/*.xcworkspace
+ios/Pods/
+ios/.xcode.env.local
+ios/build/
+ios/DerivedData/
+*.mobileprovision
+*.p12
+
+# Supabase / Environment Variables
+# IMPORTANT: Never commit your service role keys or production secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+supabase/.temp/
+
+# IDE / Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+thumbs.db
+ehthumbs.db
+
+# TypeScript
+*.tsbuildinfo
+
+# Debug
+debug/
